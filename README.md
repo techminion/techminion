@@ -19,4 +19,4 @@ I'm a full-stack and platform engineer in Hyderabad, India. By day I work on pla
 
 ### Get in touch
 
-[amey@khaire.dev](mailto:amey@khaire.dev) · [LinkedIn](https://www.linkedin.com/in/amey-khaire01/)
+[Portfolio](https://amey.khaire.dev) · [amey@khaire.dev](mailto:amey@khaire.dev) · [LinkedIn](https://www.linkedin.com/in/amey-khaire01/)
